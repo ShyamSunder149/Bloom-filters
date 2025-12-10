@@ -1,0 +1,16 @@
+# dune exec hello
+# OCAMLPARAM: unset
+# Shared cache: enabled-except-user-rules
+# Shared cache location: /Users/shyam/.cache/dune/db
+# Workspace root: /Users/shyam/nitro/bloom/hello
+# Auto-detected concurrency: 10
+# Dune context:
+#  { name = "default"
+#  ; kind = "default"
+#  ; profile = Dev
+#  ; merlin = true
+#  ; fdo_target_exe = None
+#  ; build_dir = In_build_dir "default"
+#  ; instrument_with = []
+#  }
+$ /Users/shyam/.opam/default/bin/ocamlc.opt -config > /var/folders/ll/7kqx8txx7x1f_nmnmkx4bt580000gn/T/dune_350910_output
