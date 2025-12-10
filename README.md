@@ -1,2 +1,2 @@
-# bloom_filters
+# Bloom Filters
 Simple Bloom filter implementation in OCaml
